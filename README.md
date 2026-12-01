@@ -3,6 +3,18 @@
 ## Project Overview
 This project focuses on building a machine learning classification model to accurately identify fraudulent transactions. The primary goal is to develop a robust system that maximizes the detection of actual fraud (high recall) while keeping false alarms to a minimum.
 
+## Model Experiments
+Several classification models were explored to identify fraudulent transactions:
+
+* **Logistic Regression**
+* **Decision Tree**
+* **Random Forrest**
+* **XGBoost**
+
+The models were compared using evaluation measures suited to the highly imbalanced dataset, rather than relying on accuracy alone. It identifies the **Decision Tree Classifier** as the best model, with a precision of **0.9970**, recall of **0.9988**, and F1-score of **0.9979**.
+
+These results indicate strong performance in identifying fraud while maintaining a balance between precision and recall. It mentions addressing class imbalance, but the specific technique is still a placeholder.
+
 ## Dataset
 * **Source:** https://www.kaggle.com/datasets/mosapabdelghany/credit-card-fraud-detection
 * **Description:** Content The dataset contains transactions made by credit cards in September 2013 by European cardholders. This dataset presents transactions that occurred in two days, where we have 492 frauds out of 284,807 transactions. The dataset is highly unbalanced, the positive class (frauds) account for 0.172% of all transactions.
