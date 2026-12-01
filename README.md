@@ -3,6 +3,13 @@
 ## Project Overview
 This project focuses on building a machine learning classification model to accurately identify fraudulent transactions. The primary goal is to develop a robust system that maximizes the detection of actual fraud (high recall) while keeping false alarms to a minimum.
 
+## Objective
+* Perform exploratory data analysis (EDA).
+* Prepare and preprocess the financial transaction dataset.
+* Develop and compare multiple Machine Learning models.
+* Evaluate model performance using appropriate classification metrics.
+* Identify the model with the most suitable performance for fraud detection.
+
 ## Model Experiments
 Several classification models were explored to identify fraudulent transactions:
 
@@ -45,6 +52,13 @@ These results indicate strong performance in identifying fraud while maintaining
   * **Precision:** 0.9970
   * **Recall:** 0.9988
   * **F1-Score:** 0.9979
+
+## Evaluation 
+Based on the scoring summary table and confusion matrices, the evaluation metrics confirm that the Decision Tree outperforms all other models across every key performance indicator.
+
+The Decision Tree achieved the highest Accuracy (99.79%) and F1-Score (0.9979), demonstrating an exceptionally robust balance between precision and recall. Specifically, its top-tier Recall of 99.88% means it successfully identifies almost all fraudulent transactions, minimizing missed cases (only 93 missed) and drastically reducing risk exposure (financial loss). Simultaneously, its Precision of 99.70% ensures that genuine transactions are rarely misclassified, minimizing operational friction and maintaining a seamless user experience with only 266 false positives.
+
+While XGBoost delivers strong, competitive results with an F1-Score of 99.42%, it still falls slightly short of the Decision Tree in efficiency. Meanwhile, Logistic Regression lags significantly behind with a lower Accuracy (94.40%) and Recall (91.40%), making it unsuitable for this high-stakes fraud detection task due to the high volume of undetected fraud.
 
 ## How to Run
 1. Clone this repository: `git clone https://github.com/fzkmdly/Financial-Fraud-Detection/`
